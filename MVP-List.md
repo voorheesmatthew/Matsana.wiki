@@ -1,4 +1,4 @@
-Matsana, an Asana clone, is a web application that allows teams to manage Projects with Tasks, and collaborate. Also unicorns.
+Matsana, an Asana clone, is a web application that allows Teams to manage Projects with Tasks, and collaborate. Also Unicorns.
 
 1. New account creation, login, and guest/demo login (TBD, 1 day)
   * Users can sign up, sign in, log out
@@ -8,7 +8,7 @@ Matsana, an Asana clone, is a web application that allows teams to manage Projec
 4. Projects (TBD, 2 days)
   * Users Project features
       * Users can view a grid of their Projects on **Home**
-      * Users can make Projects in their team/workspace
+      * Users can create Projects in their team/workspace
       * Users can decide on List or Grid layout (BONUS: privacy & templates)
       * Users can assign other users to Projects
   * Adequate styling
@@ -34,7 +34,7 @@ Matsana, an Asana clone, is a web application that allows teams to manage Projec
 7. Profile: aka **Dashboard** (TBD, 2 days)
   * Users Profile and Dashboard features
     * Users have a private dashboard of Project Summaries
-    * Users have profile settings with their profile picture, role, department, pronouns, about me, and vacation indicator (BONUS add additional tabs i.e. Display, Hacks, etc)
+    * Users have profile settings with their profile picture, role, department, pronouns, about me, and vacation indicator (BONUS add additional tabs, i.e., Display, Hacks, etc.)
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
