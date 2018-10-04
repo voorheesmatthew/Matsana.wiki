@@ -46,6 +46,7 @@
 | ------------ | --------- | ------- |
 | `id` | Integer | not null, primary key |
 | `project_name` | string | not null, indexed, unique |
+| `layout` | string | not null |
 | `team_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -75,6 +76,8 @@
 | ------------ | --------- | ------- |
 | `id` | Integer | not null, primary key |
 | `task_name` | string | not null, indexed, unique |
+| `description` | text | not null |
+| `due_date` | date | not null |
 | `project_id` | integer | not null, indexed, foreign key |
 | `user_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
