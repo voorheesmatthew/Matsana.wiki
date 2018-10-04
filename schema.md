@@ -24,8 +24,21 @@
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-**NB** Do I need a joins table for users which have many teams and teams who have many users?
+* index on `workspace_name`
 
+## `users_teams`
+
+| column name  | data type | details |
+| ------------ | --------- | ------- |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null |
+| `team_id` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `user_id` references `users`
+* `team_id` references `teams`
+* index on `[:user_id, :team_id], unique: true`
 
 ## `projects`
 
@@ -38,10 +51,22 @@
 | `updated_at` | datetime | not null |
 
 * `team_id` references `teams`
-* index on `project_name, unique: true`
+* index on `project_name`
 * index on `team_id`
 
-**NB** Do I need a joins table for users who have many projects and projects which have many users? && What about team_id uniqueness?
+## `users_projects`
+
+| column name  | data type | details |
+| ------------ | --------- | ------- |
+| `id` | integer | not null, primary key |
+| `user_id` | integer | not null |
+| `project_id` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `user_id` references `users`
+* `project_id` references `projects`
+* index on `[:user_id, :project_id], unique: true`
 
 
 ## `tasks`
@@ -57,6 +82,6 @@
 
 * `project_id` references `projects`
 * `user_id` references `users`
-* index on `task_name, unique: true`
+* index on `task_name`
 * index on `project_id`
 * index on `user_id`
