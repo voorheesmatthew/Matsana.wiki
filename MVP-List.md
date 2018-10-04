@@ -17,6 +17,7 @@ Matsana, an Asana clone, is a web application that allows Teams to manage Projec
 5. Tasks (TBD, 2 days)
   * Users Task features
     * Users can add Tasks to their Projects within columns or sections (depending on layout)
+    * Users can add a description and attach files to Tasks
     * Users can see all Tasks together from **My Tasks**
     * Users can see specific Tasks from project show page
     * Users can assign other users to Tasks
@@ -34,7 +35,7 @@ Matsana, an Asana clone, is a web application that allows Teams to manage Projec
 7. Profile: aka **Dashboard** (TBD, 2 days)
   * Users Profile and Dashboard features
     * Users have a private dashboard of Project Summaries
-    * Users have profile settings with their profile picture, role, department, pronouns, about me, and vacation indicator (BONUS add additional tabs, i.e., Display, Hacks, etc.)
+    * Users have profile settings including profile picture, role, department, pronouns, about me, and vacation indicator (BONUS add additional tabs, i.e., Display, Hacks, etc.)
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
