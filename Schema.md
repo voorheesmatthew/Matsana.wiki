@@ -20,32 +20,32 @@
 | column name  | data type | details |
 | ------------ | --------- | ------- |
 | `id` | integer | not null, primary key |
-| `workspace_name` | string | not null |
+| `team_name` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* index on `workspace_name`
+* index on `team_name`
 
-## `users_teams`
+## `teams_users`
 
 | column name  | data type | details |
 | ------------ | --------- | ------- |
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null |
 | `team_id` | integer | not null |
+| `user_id` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `user_id` references `users`
 * `team_id` references `teams`
-* index on `[:user_id, :team_id], unique: true`
+* `user_id` references `users`
+* index on `[:team_id, :user_id], unique: true`
 
 ## `projects`
 
 | column name  | data type | details |
 | ------------ | --------- | ------- |
 | `id` | Integer | not null, primary key |
-| `project_name` | string | not null, indexed, unique |
+| `project_name` | string | not null, indexed |
 | `layout` | string | not null |
 | `team_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
@@ -55,19 +55,19 @@
 * index on `project_name`
 * index on `team_id`
 
-## `users_projects`
+## `projects_users`
 
 | column name  | data type | details |
 | ------------ | --------- | ------- |
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null |
 | `project_id` | integer | not null |
+| `user_id` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `user_id` references `users`
 * `project_id` references `projects`
-* index on `[:user_id, :project_id], unique: true`
+* `user_id` references `users`
+* index on `[:project_id, :user_id], unique: true`
 
 
 ## `tasks`
@@ -75,10 +75,9 @@
 | column name  | data type | details |
 | ------------ | --------- | ------- |
 | `id` | Integer | not null, primary key |
-| `task_name` | string | not null, indexed, unique |
+| `task_name` | string | not null, indexed |
 | `description` | text | not null |
 | `due_date` | date | not null |
-| `project_id` | integer | not null, indexed, foreign key |
 | `user_id` | integer | not null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
@@ -86,5 +85,20 @@
 * `project_id` references `projects`
 * `user_id` references `users`
 * index on `task_name`
+* index on `due_date`
 * index on `project_id`
 * index on `user_id`
+
+## `projects_tasks`
+
+| column name  | data type | details |
+| ------------ | --------- | ------- |
+| `id` | integer | not null, primary key |
+| `project_id` | integer | not null |
+| `task_id` | integer | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* `project_id` references `projects`
+* `task_id` references `tasks`
+* index on `[:project_id, :task_id], unique: true`
