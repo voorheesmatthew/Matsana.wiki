@@ -22,7 +22,7 @@
 | column name  | data type | details |
 | ------------ | --------- | ------- |
 | `id` | integer | not null, primary key |
-| `team_name` | string | not null |
+| `team_name` | string | not null, indexed |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -50,12 +50,15 @@
 | `project_name` | string | not null, indexed |
 | `layout` | string | not null |
 | `team_id` | integer | not null, indexed, foreign key |
+| `owner_id` | integer | null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `team_id` references `teams`
+* `user_id` references `users`
 * index on `project_name`
 * index on `team_id`
+* index on `owner_id`
 
 ## `projects_users`
 
@@ -63,7 +66,7 @@
 | ------------ | --------- | ------- |
 | `id` | integer | not null, primary key |
 | `project_id` | integer | not null |
-| `user_id` | integer | not null |
+| `user_id` | integer | null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
@@ -78,17 +81,19 @@
 | ------------ | --------- | ------- |
 | `id` | Integer | not null, primary key |
 | `task_name` | string | not null, indexed |
-| `description` | text | not null |
-| `due_date` | date | not null |
-| `user_id` | integer | not null, indexed, foreign key |
+| `description` | text | null |
+| `due_date` | date | null |
+| `team_id` | integer | not null, indexed, foreign key |
+| `user_id` | integer | null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* `project_id` references `projects`
+* `team_id` references `teams`
 * `user_id` references `users`
 * index on `task_name`
 * index on `due_date`
 * index on `project_id`
+* index on `team_id`
 * index on `user_id`
 
 ## `projects_tasks`
@@ -96,8 +101,8 @@
 | column name  | data type | details |
 | ------------ | --------- | ------- |
 | `id` | integer | not null, primary key |
-| `project_id` | integer | not null |
-| `task_id` | integer | not null |
+| `project_id` | integer | null |
+| `task_id` | integer | null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
