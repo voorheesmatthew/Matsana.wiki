@@ -15,8 +15,6 @@
 * index on `username, unique: true`
 * index on `session_token, unique: true`
 
-**NB** Do I need row: | `img_url` | string | not null, indexed, unique |
-
 ## `teams`
 
 | column name  | data type | details |
