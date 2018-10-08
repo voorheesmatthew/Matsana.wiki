@@ -24,7 +24,7 @@ Matsana, an Asana clone, is a web application that allows Users on Teams to mana
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-6. Teams (aka Workspaces) (10/17, 2 days)
+6. Teams (aka Workspaces) (10/17, 1 day)
   * Users Team features
     * Users can create Teams
     * Users can edit their Teams (adding/removing users)
@@ -32,7 +32,7 @@ Matsana, an Asana clone, is a web application that allows Users on Teams to mana
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-7. Profile: aka **Dashboard** (10/20, 2 days)
+7. Profile: aka **Dashboard** (10/19, 2 days)
   * Users Profile and Dashboard features
     * Users have a private dashboard of Project Summaries
     * Users have profile settings including profile picture, role, department, pronouns, about me, and vacation indicator (BONUS add additional tabs, i.e., Display, Hacks, etc.)
