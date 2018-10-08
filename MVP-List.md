@@ -1,11 +1,11 @@
 Matsana, an Asana clone, is a web application that allows Users on Teams to manage Projects with Tasks, and collaborate. Also Unicorns.
 
-1. New account creation, login, and guest/demo login (TBD, 1 day)
+1. A production README (10/9, .25 days)
+2. Hosting on Heroku (10/9, .25 days)
+3. New account creation, login, and guest/demo login (10/11, 2 days)
   * Users can sign up, sign in, log out
   * Users can use a demo login to try the site
-2. A production README (TBD, .5 day)
-3. Hosting on Heroku (TBD, .5 day)
-4. Projects (TBD, 2 days)
+4. Projects (10/13, 2 days)
   * Users Project features
       * Users can view a grid of their Projects on **Home**
       * Users can create Projects in their team/workspace
@@ -14,7 +14,7 @@ Matsana, an Asana clone, is a web application that allows Users on Teams to mana
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-5. Tasks (TBD, 2 days)
+5. Tasks (10/15, 2 days)
   * Users Task features
     * Users can add Tasks to their Projects within columns or sections (depending on layout)
     * Users can add a description and attach files to Tasks
@@ -24,7 +24,7 @@ Matsana, an Asana clone, is a web application that allows Users on Teams to mana
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-6. Teams (aka Workspaces) (TBD, 2 days)
+6. Teams (aka Workspaces) (10/17, 2 days)
   * Users Team features
     * Users can create Teams
     * Users can edit their Teams (adding/removing users)
@@ -32,7 +32,7 @@ Matsana, an Asana clone, is a web application that allows Users on Teams to mana
   * Adequate styling
   * Smooth, bug-free navigation
   * Adequate and appropriate seeds to demonstrate the feature
-7. Profile: aka **Dashboard** (TBD, 2 days)
+7. Profile: aka **Dashboard** (10/20, 2 days)
   * Users Profile and Dashboard features
     * Users have a private dashboard of Project Summaries
     * Users have profile settings including profile picture, role, department, pronouns, about me, and vacation indicator (BONUS add additional tabs, i.e., Display, Hacks, etc.)
