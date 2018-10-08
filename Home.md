@@ -4,5 +4,5 @@ Welcome to the Matsana wiki!
 * [MVP List](https://github.com/voorheesmatthew/Matsana/wiki/MVP-List)
 * [Schema](https://github.com/voorheesmatthew/Matsana/wiki/schema)
 * [Sample State](https://github.com/voorheesmatthew/Matsana/wiki/Sample-State)
-* [Frontend routes and components](https://github.com/voorheesmatthew/Matsana/wiki/Frontend-Routes)
-* Backend routes
+* [Frontend Routes and components](https://github.com/voorheesmatthew/Matsana/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/voorheesmatthew/Matsana/wiki/Backend-Routes)
