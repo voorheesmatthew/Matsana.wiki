@@ -19,14 +19,14 @@
 
 ### `teams`
 
-* `GET /api/teams/:user_id` - all teams for a user
+* `GET /api/users/:user_id/teams` - all teams for a user (nested)
 * `POST /api/teams` - creates a team
 * `PATCH /api/teams/:id` - edit a team
 * `DELETE /api/teams/:id` - remove a team
 
 ### `projects`
 
-* `GET /api/projects/:team_id` - all projects for a team
+* `GET /api/teams/:team_id/projects` - all projects for a team (nested)
 * `GET /api/projects/:id` - returns a project
 * `POST /api/projects` - creates a project
 * `PATCH /api/projects/:id` - edit a project
@@ -34,7 +34,7 @@
 
 ### `tasks`
 
-* `GET /api/tasks/:user_id/:team_id` - all tasks for a user within their team
+* `GET /api/users/:user_id/teams/:team_id/tasks` - all tasks for a user within their team (nested)
 * `GET /api/tasks/:id` - returns a task
 * `POST /api/tasks` - creates a task
 * `PATCH /api/tasks/:id` - edit a task
