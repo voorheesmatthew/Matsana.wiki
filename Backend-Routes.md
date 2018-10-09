@@ -35,7 +35,6 @@
 ### `tasks`
 
 * `GET /api/users/:user_id/teams/:team_id/tasks` - all tasks for a user within their team (nested)
-* `GET /api/tasks/:id` - returns a task
 * `POST /api/tasks` - creates a task
 * `PATCH /api/tasks/:id` - edit a task
 * `DELETE /api/tasks/:id` - remove a task
