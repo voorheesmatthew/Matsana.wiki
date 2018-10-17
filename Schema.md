@@ -82,29 +82,20 @@
 | `task_name` | string | not null, indexed |
 | `description` | text | null |
 | `due_date` | date | null |
+| `complete` | Boolean | not null, default: false |
 | `team_id` | integer | not null, indexed, foreign key |
 | `user_id` | integer | null, indexed, foreign key |
+| `project_id` | integer | null, indexed, foreign key |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
 * `team_id` references `teams`
 * `user_id` references `users`
+* `project_id` references `projects
 * index on `task_name`
 * index on `due_date`
 * index on `project_id`
 * index on `team_id`
 * index on `user_id`
 
-## `projects_tasks`
 
-| column name  | data type | details |
-| ------------ | --------- | ------- |
-| `id` | integer | not null, primary key |
-| `project_id` | integer | null |
-| `task_id` | integer | null |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-* `project_id` references `projects`
-* `task_id` references `tasks`
-* index on `[:project_id, :task_id], unique: true`
