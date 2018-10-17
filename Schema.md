@@ -80,7 +80,6 @@
 | ------------ | --------- | ------- |
 | `id` | Integer | not null, primary key |
 | `task_name` | string | not null, indexed |
-| `description` | text | null |
 | `due_date` | date | null |
 | `complete` | Boolean | not null, default: false |
 | `team_id` | integer | not null, indexed, foreign key |
